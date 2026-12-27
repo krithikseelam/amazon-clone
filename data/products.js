@@ -55,6 +55,31 @@ class Clothing extends Product{
   }
 } // Clothing is the child class of Product
 
+// const date = new Date();
+// console.log(date);
+// console.log(date.toLocaleTimeString());
+
+// console.log(this); // this will be undefined
+
+// const object2 = {
+//   a: 2,
+//   b: this.a
+// }
+
+// function logThis(){
+//   console.log(this); // this will be undefined
+// }
+// logThis();
+// logThis.call('hello'); // the 1st parameter in the call will give value to this and run the function
+
+// const object3 = {
+//   method: () => {
+//     console.log(this); // this will have the same value as the value of this outside the arrow function
+//   }
+// }
+
+// object3.method();
+
 export const products = [
   {
     id: "e43638ce-6aa0-4b85-b27f-e1d07eb678c6",
